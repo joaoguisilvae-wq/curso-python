@@ -2,4 +2,4 @@
 # + - / *
 # Dividir e arredondar //
 # ** exponenciação
-# % resto da divisão 
+# % resto da divisão

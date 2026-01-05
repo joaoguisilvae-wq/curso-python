@@ -1,4 +1,4 @@
-# if, elif e else 
+# if, elif e else
 
 entrada = input("Você quer entrar ou sair?")
 
@@ -6,5 +6,5 @@ if entrada == "entrar":
     print("Você entrou no sistema")
 elif entrada == "sair":
     print("Você saiu do sistema")
-else: 
+else:
     print("Você não entrou nem saiu")

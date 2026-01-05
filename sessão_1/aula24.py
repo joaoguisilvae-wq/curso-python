@@ -13,7 +13,10 @@ sobrenome = input("Qual seu sobrenome? ")
 print(f"Ok senhor {sobrenome}, agora diga")
 
 encontrar = input("Oque quer encontar no seu sobrenome? ")
+
 if encontrar in sobrenome:
+
     print(f"{encontrar} está em {sobrenome}")
 else:
+
     print(f"{encontrar} não esta em {sobrenome}")

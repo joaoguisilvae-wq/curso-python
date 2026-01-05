@@ -1,4 +1,4 @@
 # Variaveis
-comida = 'melancia'
+comida = "melancia"
 idade = 30
 nome = "jg"
